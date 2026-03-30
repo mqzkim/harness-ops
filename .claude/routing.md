@@ -15,6 +15,8 @@
   skill: ops-sync
 
 ## agents
+- pattern: 보고서|report|분석|analysis|성과|performance|트렌드|trend
+  agent: ops-reporter
 
 ## Fallback
 매칭 실패 시 → `~/.claude/agents/architect.md` 호출
