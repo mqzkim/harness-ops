@@ -1,0 +1,9 @@
+{
+  "summary": {
+    "total": 0,
+    "by_department": {},
+    "by_status": { "active": 0, "idle": 0, "offline": 0 },
+    "by_tier": { "recruit": 0, "specialist": 0, "expert": 0, "master": 0, "legend": 0 }
+  },
+  "agents": []
+}

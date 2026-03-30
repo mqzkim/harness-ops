@@ -1,0 +1,9 @@
+{
+  "active_runs": [],
+  "circuit_breaker": {
+    "total_breakers": 0,
+    "open": 0,
+    "closed": 0,
+    "half_open": 0
+  }
+}

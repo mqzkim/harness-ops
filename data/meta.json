@@ -1,0 +1,7 @@
+{
+  "department": "Operations",
+  "last_sync": "2026-03-30T00:00:00Z",
+  "version": "1.0.0",
+  "covers": ["agents", "pipelines", "tasks", "dispatch", "leaderboard", "gamification"],
+  "pages": ["/office", "/pipelines", "/tasks", "/environments", "/leaderboard"]
+}

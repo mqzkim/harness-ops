@@ -1,0 +1,9 @@
+{
+  "summary": {
+    "total": 0,
+    "by_status": { "pending": 0, "in_progress": 0, "review": 0, "done": 0, "failed": 0 },
+    "by_priority": { "low": 0, "medium": 0, "high": 0, "critical": 0 },
+    "by_lifecycle": { "plan": 0, "in_progress": 0, "review": 0, "done": 0 }
+  },
+  "recent_tasks": []
+}
